@@ -159,13 +159,13 @@ You can generate it by running the training notebook.
 ## 📸 Project Screenshots
 
 ### 🔹 API Request
-![API Input](images/api_input.png)
+![API Input](Images/api_input.png)
 
 ### 🔹 Prediction Output
-![Output](images/prediction_output.png)
+![Output](Images/prediction_output.png)
 
 ### 🔹 Server Running
-![Server](images/server_running.png)
+![Server](Images/server_running.png)
 
 ## 🔹 Author
 
